@@ -1,0 +1,39 @@
+START
+
+// Gather Ingredients
+ingredients = [
+    "pizza dough",
+    "tomato sauce",
+    "cheese",
+    "toppings" // e.g., pepperoni, mushrooms, onions, etc.
+]
+
+// Preheat Oven
+oven_temperature = 220 // degrees Celsius
+PREHEAT oven to oven_temperature
+
+// Prepare Dough
+ROLL OUT pizza dough to desired thickness
+PLACE dough on baking tray or pizza stone
+
+// Add Sauce
+SPREAD tomato sauce evenly over dough
+
+// Add Cheese
+SPRINKLE cheese evenly over sauce
+
+// Add Toppings
+FOR each topping in toppings
+    ADD topping evenly over cheese
+END FOR
+
+// Bake Pizza
+PLACE pizza in preheated oven
+BAKE for 12-15 minutes or until cheese is melted and crust is golden
+
+// Serve
+REMOVE pizza from oven
+SLICE pizza
+SERVE hot
+
+END
